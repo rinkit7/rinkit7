@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="20" viewBox="0 0 224 20">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .copper { stop-color: #f2ab79 }
+      .rose { stop-color: #efa4c3 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="ink">
+      <stop class="copper" stop-color="#984818"/>
+      <stop class="rose" offset="1" stop-color="#914d6e"/>
+    </linearGradient>
+  </defs>
+  <text x="0" y="15" fill="url(#ink)" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600">Komm, süsser Tod · Arianne</text>
+</svg>
