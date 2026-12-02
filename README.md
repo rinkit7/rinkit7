@@ -4,8 +4,8 @@
 </picture>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/record-card-dark.png"><img src="assets/record-card-light.png" width="232" height="52" alt="Komm, süsser Tod · Arianne · 7:44"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/record-card-dark.png"><img src="assets/record-card-light.png" width="204" height="46" alt="Komm, süsser Tod · Arianne · 7:44"></picture></summary>
 
-https://github.com/user-attachments/assets/9726c044-ea09-49e4-9019-d3ad7ebb28a7
+https://github.com/user-attachments/assets/3851c892-ba77-4afd-98a0-e2484083c06a
 
 </details>
